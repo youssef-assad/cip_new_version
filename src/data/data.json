@@ -1,0 +1,263 @@
+{
+  "company": {
+    "name": "Chaudro Industrie Plast",
+    "short": "CIP",
+    "tagline": "Votre partenaire industriel de confiance",
+    "description": "La société Chaudro Industrie Plast (CIP) est spécialisée dans la chaudronnerie inox, l'électromécanique, la maintenance industrielle et la production de machines sur mesure.",
+    "address": "Had Soualem, Province de Berrechid, Maroc",
+    "phone": "+212 661 946 011",
+    "whatsapp": "+212 661946011",
+    "email": "cip.industrie@gmail.com",
+    "hours": "Lun–Ven : 8h00–18h00 | Sam : 8h00–13h00",
+    "stats": [
+      { "value": "10+", "label": "Ans d'expérience" },
+      { "value": "500+", "label": "Projets livrés" },
+      { "value": "6", "label": "Secteurs couverts" },
+      { "value": "100%", "label": "Clé en main" }
+    ],
+    "philosophy": [
+      "Pour un même produit, nous offrons une meilleure qualité.",
+      "Pour une même qualité, nous offrons un meilleur prix.",
+      "Pour un même prix, nous offrons un meilleur service.",
+      "Pour un même service, nous offrons une meilleure crédibilité."
+    ],
+    "social": {
+      "facebook": "#",
+      "linkedin": "#",
+      "whatsapp": "https://wa.me/212661946011"
+    }
+  },
+
+  "categories": [
+    {
+      "id": "inox",
+      "label": "Chaudronnerie Inox",
+      "icon": "🔩",
+      "color": "#1a3a6b",
+      "description": "Fabrication sur mesure de pièces et équipements en acier inoxydable 304/316L pour les industries alimentaire, médicale et industrielle.",
+      "bg": "linear-gradient(135deg,#1a3a6b,#0d2452)"
+    },
+    {
+      "id": "soufflage",
+      "label": "Soufflage PET",
+      "icon": "🧴",
+      "color": "#0891b2",
+      "description": "Machines de soufflage semi-automatiques et automatiques, moules et préformes pour bouteilles PET eau, huile, jus et produits ménagers.",
+      "bg": "linear-gradient(135deg,#0891b2,#0e7490)"
+    },
+    {
+      "id": "industrie",
+      "label": "Industrie & Machines",
+      "icon": "⚙️",
+      "color": "#7c3aed",
+      "description": "Conception, fabrication et installation de machines industrielles clé en main. Mélangeurs, lignes d'injection, générateurs et maintenance électromécanique.",
+      "bg": "linear-gradient(135deg,#7c3aed,#5b21b6)"
+    },
+    {
+      "id": "medical",
+      "label": "Mobilier Médical",
+      "icon": "🏥",
+      "color": "#059669",
+      "description": "Conception et fabrication de mobilier médical en inox selon les normes sanitaires internationales pour hôpitaux, cliniques et laboratoires.",
+      "bg": "linear-gradient(135deg,#059669,#047857)"
+    }
+  ],
+
+  "products": [
+    {
+      "id": 1,
+      "name": "Cuve Inox Alimentaire",
+      "category": "inox",
+      "emoji": "🫙",
+      "shortDesc": "Cuves de stockage et de process en inox 304/316L.",
+      "description": "Cuves sur mesure pour l'industrie alimentaire, pharmaceutique et chimique. Fabriquées en acier inoxydable 304 ou 316L avec finition miroir, satinée ou électropolie. Disponibles avec agitateur, isolation thermique, vanne de vidange et trappe de visite.",
+      "specs": ["Inox 304 / 316L", "Capacité 50L – 50 000L", "Finition miroir ou satiné", "Avec ou sans isolation"],
+      "tags": ["inox", "cuve", "alimentaire", "stockage"],
+      "featured": true
+    },
+    {
+      "id": 2,
+      "name": "Réservoir Sous Pression",
+      "category": "inox",
+      "emoji": "⚗️",
+      "shortDesc": "Réservoirs pressurisés certifiés pour process industriels.",
+      "description": "Fabrication de réservoirs sous pression conformes aux directives européennes. Utilisés dans les industries chimiques, pharmaceutiques et agro-alimentaires. Tests de résistance et certification inclus.",
+      "specs": ["Pression jusqu'à 16 bars", "Inox 316L", "Certificat de conformité", "Test hydrostatique"],
+      "tags": ["inox", "pression", "réservoir", "process"],
+      "featured": false
+    },
+    {
+      "id": 3,
+      "name": "Tuyauterie & Raccords Inox",
+      "category": "inox",
+      "emoji": "🔧",
+      "shortDesc": "Réseaux de tuyauteries complexes pour process industriels.",
+      "description": "Fabrication et installation de tuyauteries en inox : coudes, collecteurs, vannes, brides et raccords sanitaires. Soudure TIG de précision. Idéal pour les installations agro-alimentaires, pharmaceutiques et chimiques.",
+      "specs": ["Soudure TIG certifiée", "Diamètre 1/2\" – 12\"", "Raccords DIN/SMS/Clamp", "Plan isométrique fourni"],
+      "tags": ["tuyauterie", "inox", "soudure", "raccords"],
+      "featured": true
+    },
+    {
+      "id": 4,
+      "name": "Évier Industriel 3 Bacs",
+      "category": "inox",
+      "emoji": "🚿",
+      "shortDesc": "Évier professionnel inox pour cuisine industrielle.",
+      "description": "Éviers 3 bacs en inox 304 pour cuisines professionnelles, laboratoires et unités de transformation alimentaire. Pieds réglables, étagères optionnelles, dosseret soudé. Dimensions sur mesure.",
+      "specs": ["Inox 304 épaisseur 1,5mm", "3 bacs 400x400x250mm", "Pieds réglables 80–90cm", "Sur mesure disponible"],
+      "tags": ["cuisine", "évier", "inox", "professionnel"],
+      "featured": false
+    },
+
+    {
+      "id": 5,
+      "name": "Machine Soufflage Semi-Auto",
+      "category": "soufflage",
+      "emoji": "🏭",
+      "shortDesc": "Machine de soufflage semi-automatique pour petites séries.",
+      "description": "Machine de soufflage semi-automatique pour bouteilles PET de 0,25 L à 5 L. Idéale pour les PME souhaitant internaliser leur production. Interface simple, maintenance facile, rendement jusqu'à 1000 bouteilles/heure.",
+      "specs": ["Cadence : 800–1000 bt/h", "Formats : 0,25L – 5L", "Consommation : 9kW", "Formation opérateur incluse"],
+      "tags": ["soufflage", "PET", "semi-auto", "bouteille"],
+      "featured": true
+    },
+    {
+      "id": 6,
+      "name": "Machine Soufflage Automatique",
+      "category": "soufflage",
+      "emoji": "⚡",
+      "shortDesc": "Ligne automatique haute cadence pour production intensive.",
+      "description": "Machine de soufflage entièrement automatique pour production industrielle. Changement de moule rapide, contrôle PLC, alarmes intégrées. Convient pour les lignes d'embouteillage eau minérale, jus et huile alimentaire.",
+      "specs": ["Cadence : 2000–6000 bt/h", "PLC Siemens/Schneider", "Changement moule < 30min", "Garantie 2 ans"],
+      "tags": ["soufflage", "automatique", "PET", "ligne"],
+      "featured": true
+    },
+    {
+      "id": 7,
+      "name": "Moule Bouteille Eau 1,5L",
+      "category": "soufflage",
+      "emoji": "💧",
+      "shortDesc": "Moule aluminium haute précision pour eau minérale 1,5L.",
+      "description": "Moules en aluminium A356 usiné CNC haute précision pour bouteilles d'eau minérale 1,5L. Compatible avec toutes les marques de machines de soufflage. Design personnalisable selon les exigences du client.",
+      "specs": ["Aluminium A356 CNC", "Précision ±0,05mm", "Compatible toutes machines", "Design sur mesure"],
+      "tags": ["moule", "eau", "1.5L", "aluminium"],
+      "featured": false
+    },
+    {
+      "id": 8,
+      "name": "Moule Bidon Huile 5L",
+      "category": "soufflage",
+      "emoji": "🛢️",
+      "shortDesc": "Moule pour bidon d'huile alimentaire 5 litres.",
+      "description": "Moule aluminium pour bidon d'huile alimentaire 5L avec poignée intégrée. Finition de surface optimisée pour un démoulage parfait. Durée de vie > 500 000 cycles. Livraison avec plan 3D.",
+      "specs": ["Durée de vie > 500k cycles", "Poignée intégrée", "Finition haute brillance", "Plan 3D fourni"],
+      "tags": ["moule", "huile", "bidon", "5L"],
+      "featured": false
+    },
+
+    {
+      "id": 9,
+      "name": "Mélangeur Vertical Plastique",
+      "category": "industrie",
+      "emoji": "🔄",
+      "shortDesc": "Mélangeur vertical pour granulés et matières plastiques.",
+      "description": "Mélangeurs verticaux conçus et fabriqués sur mesure pour la plasturgie. Corps en acier inoxydable, vis sans fin hélicoïdale, moteur variateur de vitesse. Capacités de 50 kg à 2000 kg. Idéal pour mélanger résines, masterbatches et additifs.",
+      "specs": ["Capacité 50 – 2000 kg", "Moteur variateur vitesse", "Corps inox 304", "Contrôle temporisateur"],
+      "tags": ["mélangeur", "plastique", "granulés", "vertical"],
+      "featured": true
+    },
+    {
+      "id": 10,
+      "name": "Mélangeur Horizontal",
+      "category": "industrie",
+      "emoji": "↔️",
+      "shortDesc": "Mélangeur horizontal à ruban pour poudres et granulés.",
+      "description": "Mélangeur à ruban horizontal pour l'homogénéisation de poudres, granulés et produits visqueux. Cuve amovible, trappe de vidange rapide, arbre en acier inoxydable. Utilisé dans la plasturgie, l'alimentaire et la chimie.",
+      "specs": ["Ruban double hélicoïdal", "Vidange rapide < 2min", "Inox 304/316L", "Puissance 2,2 – 22 kW"],
+      "tags": ["mélangeur", "horizontal", "ruban", "poudre"],
+      "featured": false
+    },
+    {
+      "id": 11,
+      "name": "Ligne d'Injection Plastique",
+      "category": "industrie",
+      "emoji": "⚙️",
+      "shortDesc": "Installation clé en main de lignes d'injection plastique.",
+      "description": "Conception, installation et mise en service de lignes d'injection plastique complètes. Sélection de presses adaptées, périphériques (robots, convoyeurs, refroidisseurs), câblage, formation des opérateurs et suivi de production.",
+      "specs": ["Clé en main 100%", "Presses 50 – 1000T", "Formation incluse", "SAV prioritaire"],
+      "tags": ["injection", "ligne", "plastique", "clé-en-main"],
+      "featured": true
+    },
+    {
+      "id": 12,
+      "name": "Armoire Électrique Industrielle",
+      "category": "industrie",
+      "emoji": "🔌",
+      "shortDesc": "Armoires électriques sur mesure pour installations industrielles.",
+      "description": "Fabrication d'armoires électriques industrielles selon les schémas du client ou conception CIP. Composants Schneider/Siemens, indice de protection IP55/IP65, câblage soigné, tests complets avant livraison.",
+      "specs": ["IP55 / IP65", "Composants Schneider/Siemens", "Schémas électriques fournis", "Tests avant livraison"],
+      "tags": ["armoire", "électrique", "automate", "IP65"],
+      "featured": false
+    },
+
+    {
+      "id": 13,
+      "name": "Table d'Opération Inox",
+      "category": "medical",
+      "emoji": "🏥",
+      "shortDesc": "Table chirurgicale en inox pour bloc opératoire.",
+      "description": "Tables d'opération et tables de soins fabriquées en acier inoxydable 316L, conformes aux normes NF EN ISO 13485. Surface lisse sans soudure apparente, réglage en hauteur, roues avec frein. Livraison avec certificat de conformité.",
+      "specs": ["Inox 316L ISO 13485", "Réglage hauteur 70–90cm", "Roues freinées inox", "Certificat de conformité"],
+      "tags": ["médical", "table", "inox", "chirurgie"],
+      "featured": true
+    },
+    {
+      "id": 14,
+      "name": "Armoire de Stérilisation",
+      "category": "medical",
+      "emoji": "🗄️",
+      "shortDesc": "Armoire inox pour stockage et stérilisation d'instruments.",
+      "description": "Armoires de stérilisation et de rangement en inox 304 pour salles stériles, pharmacies et laboratoires. Portes vitrées ou pleines, étagères réglables perforées, joints silicone alimentaire, serrure sécurisée.",
+      "specs": ["Inox 304 brossé", "Étagères réglables", "Joint silicone FDA", "Dimensions sur mesure"],
+      "tags": ["armoire", "stérilisation", "médical", "pharmacie"],
+      "featured": false
+    },
+    {
+      "id": 15,
+      "name": "Chariot de Soins Inox",
+      "category": "medical",
+      "emoji": "🛒",
+      "shortDesc": "Chariot hospitalier en inox avec plateaux et tiroirs.",
+      "description": "Chariots de soins et de transport en inox 304 pour hôpitaux et cliniques. Deux ou trois plateaux, tiroirs coulissants, poignées ergonomiques, roues pivotantes 360° avec frein. Personnalisable selon les besoins du service.",
+      "specs": ["Inox 304 épaisseur 1,2mm", "2 ou 3 plateaux", "Roues pivotantes Ø100mm", "Poignées ergonomiques"],
+      "tags": ["chariot", "soins", "hôpital", "mobilier"],
+      "featured": true
+    },
+    {
+      "id": 16,
+      "name": "Plan de Travail Laboratoire",
+      "category": "medical",
+      "emoji": "🔬",
+      "shortDesc": "Plans de travail inox pour laboratoires et salles blanches.",
+      "description": "Plans de travail en inox 316L pour laboratoires d'analyse, salles blanches et zones stériles. Angles arrondis, surface électropolie, dosseret et rebord anti-débordement. Dimensions et configurations sur mesure.",
+      "specs": ["Inox 316L électropoli", "Angles arrondis R5mm", "Dosseret intégré", "Sur mesure longueur 600–3000mm"],
+      "tags": ["laboratoire", "plan-travail", "inox", "salle-blanche"],
+      "featured": false
+    }
+  ],
+
+  "sectors": [
+    { "icon": "🍽️", "label": "Agro-Alimentaire", "desc": "Équipements inox certifiés pour la transformation alimentaire" },
+    { "icon": "🏥", "label": "Médical & Pharma", "desc": "Mobilier et équipements conformes aux normes sanitaires" },
+    { "icon": "💧", "label": "Soufflage PET", "desc": "Lignes complètes bouteilles eau, huile, jus" },
+    { "icon": "⚙️", "label": "Industrie Plastique", "desc": "Machines d'injection et mélangeurs sur mesure" },
+    { "icon": "🏗️", "label": "Décoration Inox", "desc": "Habillage intérieur/extérieur acier inoxydable" },
+    { "icon": "🔧", "label": "Maintenance", "desc": "Maintenance industrielle et électromécanique" }
+  ],
+
+  "services": [
+    { "icon": "📐", "title": "Conception sur mesure", "desc": "Étude et design de vos équipements selon vos spécifications exactes." },
+    { "icon": "🏭", "title": "Fabrication", "desc": "Production en atelier équipé avec contrôle qualité à chaque étape." },
+    { "icon": "🚚", "title": "Livraison & Installation", "desc": "Transport sécurisé et installation sur site par nos techniciens." },
+    { "icon": "🛠️", "title": "SAV & Maintenance", "desc": "Contrats de maintenance préventive et curative disponibles." }
+  ]
+}

@@ -1,0 +1,62 @@
+
+/* ══════════════════════════════════════════════
+   styles/global.css
+══════════════════════════════════════════════ */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --blue:    #1a3a6b;
+  --blue2:   #0d2452;
+  --red:     #e63946;
+  --gold:    #f4a261;
+  --light:   #f8f9fc;
+  --gray:    #6b7280;
+  --border:  #e5e7eb;
+  --shadow:  0 4px 24px rgba(26,58,107,.10);
+  --radius:  14px;
+}
+
+html { scroll-behavior: smooth; }
+body { font-family: 'Inter', sans-serif; color: #1a1a2e; background: #fff; }
+
+/* ── Global animation helpers ── */
+[data-animate] {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity .55s ease, transform .55s ease;
+}
+[data-animate].visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* ── Shared inner container ── */
+.inner { max-width: 1200px; margin: auto; padding: 0 24px; }
+
+/* ── Shared section head ── */
+.sectionHead { text-align: center; margin-bottom: 48px; }
+.sectionHead h2 { font-size: clamp(1.7rem, 3vw, 2.4rem); font-weight: 800; color: var(--blue); margin-top: 8px; }
+.sectionHead p { color: var(--gray); font-size: 16px; margin-top: 10px; max-width: 580px; margin-inline: auto; }
+
+/* ── Keyframes ── */
+@keyframes floatY {
+  0%,100% { transform: translateY(0); }
+  50%      { transform: translateY(-18px); }
+}
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+@keyframes fadeUp {
+  from { opacity:0; transform:translateY(30px); }
+  to   { opacity:1; transform:none; }
+}
+@keyframes fadeRight {
+  from { opacity:0; transform:translateX(30px); }
+  to   { opacity:1; transform:none; }
+}
+@keyframes pulse {
+  0%,100% { box-shadow: 0 0 0 0 rgba(230,57,70,.35); }
+  50%      { box-shadow: 0 0 0 12px rgba(230,57,70,0); }
+}
